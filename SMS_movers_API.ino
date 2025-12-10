@@ -10,7 +10,7 @@ const char* password = "Langii7@7";
 // ===== SMS Movers API Credentials =====
 const char* smApiKey   = "YOUR_SMSMOVERS_API_KEY";   // Replace with your API key
 const char* smSenderID = "SMSMOVER";                 // Sender ID registered in SMS Movers
-const char* smPhone    = "+254758010300";            // Target phone number
+const char* smPhone    = "+2547********";            // Target phone number
 
 // ===== Webserver =====
 WebServer server(80);
