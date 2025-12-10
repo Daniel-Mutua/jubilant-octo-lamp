@@ -4,8 +4,8 @@
 #include <WiFiClientSecure.h>
 
 // ===== Wi-Fi Credentials =====
-const char* ssid = "JTL FAIBA";
-const char* password = "Langii7@7";
+const char* ssid = "YOUR WIFI NAME";
+const char* password = "YOUR WIFI PASSWORD"
 
 // ===== SMS Movers API Credentials =====
 const char* smApiKey   = "YOUR_SMSMOVERS_API_KEY";   // Replace with your API key
